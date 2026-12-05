@@ -1,7 +1,9 @@
 # Privacy Policy / Політика конфіденційності / Datenschutzrichtlinie
 
-**App:** Medical Handbook (Медичний довідник; also published as "Medical
-Directory ACHI, ICD-10" / "Медичний довідник АКМІ, МКХ-10")
+**App:** MedBook — offline medical code reference for professionals
+(store titles: "MedBook: ICD-10, ACHI, ICPC-2" / "MedBook: ICD-10-GM, OPS
+& GOÄ"; previously published as «Медичний довідник АКМІ, МКХ-10» and
+"Medical Classificator")
 **Developer:** docapp — contact: docapp.ua1@gmail.com
 **Effective date / Дата набрання чинності / Datum:** 2026-12-05
 
@@ -13,7 +15,7 @@ are full equivalents provided for user convenience.
 ## English
 
 ### 1. Introduction
-This privacy policy applies to the Medical Handbook app (hereinafter "the
+This privacy policy applies to the MedBook app (hereinafter "the
 App"), a free offline reference of medical classifications for healthcare
 professionals. We do not collect any personal information and do not require
 registration or an account to use the App.
@@ -28,7 +30,7 @@ your device.
 The App works fully offline. Optionally, it can download country data packs
 (classifier files, e.g. the German ICD-10-GM / OPS / GOÄ pack) from the
 developer's public GitHub repository
-(`https://github.com/docapp-apps/docapp-packs`). Such a download is a plain
+(`https://github.com/docapp-apps/medbook-packs`). Such a download is a plain
 file request and transmits no personal information; as with any web traffic,
 the hosting provider may record technical server logs (e.g. IP address)
 under its own privacy policy. Downloaded packs are verified by SHA-256
@@ -80,7 +82,7 @@ docapp.ua1@gmail.com
 ## Українська
 
 ### 1. Вступ
-Ця політика конфіденційності стосується додатка «Медичний довідник»
+Ця політика конфіденційності стосується додатка «MedBook»
 (далі — «Додаток») — безкоштовного офлайн-довідника медичних класифікаторів
 для фахівців охорони здоров'я. Ми не збираємо жодну особисту інформацію
 користувачів і не вимагаємо реєстрації чи створення облікових записів.
@@ -96,7 +98,7 @@ docapp.ua1@gmail.com
 Додаток повністю працює офлайн. За бажанням він може завантажити пакети
 даних країни (файли класифікаторів, напр. німецький пакет ICD-10-GM / OPS /
 GOÄ) з відкритого GitHub-репозиторію розробника
-(`https://github.com/docapp-apps/docapp-packs`). Таке завантаження —
+(`https://github.com/docapp-apps/medbook-packs`). Таке завантаження —
 звичайний запит файлу, жодна особиста інформація при цьому не передається;
 як і у будь-якому веб-руху, хостинг-провайдер може вести технічні серверні
 логи (напр. IP-адресу) згідно зі своєю політикою. Завантажені пакети
@@ -149,8 +151,7 @@ docapp.ua1@gmail.com
 ## Deutsch
 
 ### 1. Einstieg
-Diese Datenschutzrichtlinie gilt für die App „Medical Handbook"
-(„Медичний довідник") – ein kostenloses Offline-Nachschlagewerk
+Diese Datenschutzrichtlinie gilt für die App „MedBook" – ein kostenloses Offline-Nachschlagewerk
 medizinischer Klassifikationen für Fachkräfte im Gesundheitswesen. Wir
 erheben keine personenbezogenen Daten; eine Registrierung oder ein Konto
 ist nicht erforderlich.
@@ -165,7 +166,7 @@ gewähltes Länder-Datenpaket) werden ausschließlich auf dem Gerät gespeichert
 Die App arbeitet vollständig offline. Optional kann sie Länder-Datenpakete
 (Klassifikationsdateien, z. B. das deutsche Paket ICD-10-GM / OPS / GOÄ) aus
 dem öffentlichen GitHub-Repository des Entwicklers
-(`https://github.com/docapp-apps/docapp-packs`) herunterladen. Ein solcher
+(`https://github.com/docapp-apps/medbook-packs`) herunterladen. Ein solcher
 Download ist eine gewöhnliche Dateianfrage; personenbezogene Daten werden
 dabei nicht übermittelt. Wie bei jedem Web-Traffic kann der Hoster
 technische Server-Logs (z. B. IP-Adresse) gemäß seiner eigenen
